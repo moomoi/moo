@@ -8,7 +8,7 @@ export let site = {
   lang: 'en',
   author: 'The Tish Project Authors',
   icon: '/favicon.png',
-  image: '/icon.png',
+  image: '/og.jpg',
   themeColor: '#07070a',
   titleTemplate: '%s · Moo',
   trailingSlash: false,
